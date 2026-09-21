@@ -1,0 +1,15 @@
+{
+  "name": "开发环境",
+  "baseUrl": "http://194.1.1.246:1210/v1",
+  "headers": [
+    { "key": "Content-Type", "value": "application/json", "enabled": true },
+    { "key": "Authorization", "value": "Bearer your-token", "enabled": true }
+  ],
+  "documents": [
+    {
+      "name": "认证服务",
+      "serviceName": "auth",
+      "source": "http://194.1.1.246:1210/v1/auth/v3/api-docs"
+    }
+  ]
+}
