@@ -1,4 +1,4 @@
-#  简枢 (Swagger Debugger)
+#  SW (Swagger Debugger)
 
 基于 **Vue 3 + Vite + Ant Design Vue 4** 的 Swagger/OpenAPI 在线调试工具。
 
